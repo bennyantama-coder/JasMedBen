@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-medical-blue: #0A192F;
+  --color-medical-cyan: #00D1FF;
+  --color-medical-gray-light: #F8FAFC;
+  --color-medical-gray-medium: #E2E8F0;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-medical-gray-light)] text-[var(--color-medical-blue)] font-sans antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-slate-200/50 shadow-sm rounded-2xl;
+}
+
+.medical-gradient {
+  background: linear-gradient(135deg, #0A192F 0%, #172A45 100%);
+}
+
+.cyan-gradient {
+  background: linear-gradient(135deg, #00D1FF 0%, #0099FF 100%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "MedShare Pro | dr. Benny Antama",
+  "description": "Sistem Manajemen Jasa Medis dr. Benny Antama Syant, Sp.JP untuk RSUD, RSI, dan RSKB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
